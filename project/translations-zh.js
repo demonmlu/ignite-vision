@@ -4,3 +4,5 @@ Object.assign(window.siteZh,{"ChineseAN Affiliate Network": "ChineseAN 联盟网
 Object.assign(window.siteZh,{"Blog":"博客"});
 
 Object.assign(window.siteZh,{"Indonesia":"印尼"});
+
+Object.assign(window.siteZh,{"HOW WE WORK": "我们的工作流程", "Copy and paste your internal communication or agency brief about your brand values, target audience, campaign objectives, and budget parameters into the AI prompt window of our platform.": "将内部沟通内容或代理商简报中有关品牌价值、目标受众、营销活动目标和预算参数的信息，复制并粘贴到我们平台的 AI 提示窗口中。"});

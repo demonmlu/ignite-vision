@@ -12,8 +12,8 @@
 })();
 
 
-// Preview preset: platform-hub-dark-v2, version 2; visual confirmation pending.
-(()=>{const hero=document.querySelector('.platform-hero');let bg;function mount(){if(!bg&&window.IgniteBackgrounds)bg=IgniteBackgrounds.mount(hero,{preset:'platform-hub-dark-v2'})}mount();addEventListener('pagehide',()=>{bg?.destroy();bg=null});addEventListener('pageshow',mount)})();
+// Preview preset: platform-hubglow-dark-v4, version 4; visual confirmation pending.
+(()=>{const hero=document.querySelector('.platform-hero');let bg;function mount(){if(!bg&&window.IgniteBackgrounds)bg=IgniteBackgrounds.mount(hero,{preset:'platform-hubglow-dark-v4'})}mount();addEventListener('pagehide',()=>{bg?.destroy();bg=null});addEventListener('pageshow',mount)})();
 
 // One-shot, viewport-triggered reels and baseline-anchored chart growth.
 (()=>{

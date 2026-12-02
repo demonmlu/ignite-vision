@@ -11,3 +11,5 @@ Object.assign(window.siteZh,{"Hong Kong SAR · Greater China": "中国香港 · 
 Object.assign(window.siteZh,{"Your next opportunity starts here.":"下一次机遇，从这里开始。"});
 
 Object.assign(window.siteZh,{"(WhatsApp only)":"（仅限 WhatsApp）"});
+
+Object.assign(window.siteZh,{"Tell us your marketing objectives":"告诉我们你的营销目标","We will let you know how our AI solutions and platforms can help you meet your marketing KPIs":"我们将为你介绍，如何通过我们的 AI 解决方案和平台助你达成营销 KPI。","(Indonesian language support)":"（支持印尼语）"});

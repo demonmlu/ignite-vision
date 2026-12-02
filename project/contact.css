@@ -83,3 +83,21 @@
 
 /* Spacing after removing office coverage labels. */
 .office-heading + .office-services{margin-top:16px}
+
+.office-phone-note,.office-language-note{color:#808080}
+
+/* Two-column enquiry; retain existing section padding. */
+.contact-start{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:64px;text-align:left;align-items:end}
+.contact-start .contact-actions{margin-top:0;justify-content:flex-start}
+.contact-entry{min-width:0}
+.contact-team-email{width:100%;max-width:400px;border-bottom:1px solid #ddd;padding-bottom:16px;transition:border-color .2s}
+.contact-team-email>span{color:#808080}
+.contact-team-email strong{display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:clamp(20px,2vw,28px);overflow-wrap:anywhere}
+.contact-email-arrow{flex-shrink:0;transition:transform .2s}
+.contact-team-email:hover,.contact-team-email:focus-visible{border-color:var(--red)}
+.contact-team-email:hover .contact-email-arrow{transform:translate(3px,-3px)}
+@media(max-width:900px){.contact-start{grid-template-columns:1fr;gap:32px}}
+@media(prefers-reduced-motion:reduce){.contact-team-email,.contact-email-arrow{transition:none}.contact-team-email:hover .contact-email-arrow{transform:none}}
+
+/* Desktop section spacing approved via annotations. */
+@media(min-width:601px){.contact-start{padding-top:64px;padding-bottom:64px}.contact-offices{padding-top:64px}}
