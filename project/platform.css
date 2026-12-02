@@ -107,12 +107,12 @@
 #platform-conservative .affiliate-copy{width:100%;max-width:100%;text-align:left}
 #platform-conservative .affiliate-copy p,#platform-conservative .starry-intro p{font-size:20px;font-weight:500;line-height:1.7;letter-spacing:.4px;color:#000;text-align:left;margin:0}
 #platform-conservative .affiliate-current ul{width:100%;margin:0;padding:0;flex:0 0 auto;justify-content:flex-start}
-#platform-conservative .affiliate-current li{font-size:18px;line-height:1.5;letter-spacing:.54px}
+#platform-conservative .affiliate-current li{font-size:18px;line-height:1.5;letter-spacing:.54px;color:var(--red)}
 #platform-conservative .affiliate-block .capabilities{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding:0;margin:0;align-content:start}
-#platform-conservative .affiliate-block .capabilities:before{content:"";grid-column:2;grid-row:1;background:rgba(1,121,246,.04);border-radius:300px 300px 0 0;min-height:279px}
-#platform-conservative .affiliate-block .capabilities article:nth-child(1){grid-column:1;grid-row:1}
-#platform-conservative .affiliate-block .capabilities article:nth-child(2){grid-column:2;grid-row:2}
-#platform-conservative .affiliate-block .capabilities article:nth-child(3){grid-column:1;grid-row:2}
+#platform-conservative .affiliate-block .capabilities:before{display:none}
+#platform-conservative .affiliate-block .capabilities article:nth-child(1){grid-column:1 / -1;grid-row:1;min-height:0}
+#platform-conservative .affiliate-block .capabilities article:nth-child(2){grid-column:1;grid-row:2}
+#platform-conservative .affiliate-block .capabilities article:nth-child(3){grid-column:2;grid-row:2}
 #platform-conservative .capabilities article{padding:20px;border:1px solid rgba(0,0,0,.06);border-radius:40px;box-shadow:none;min-width:0}
 #platform-conservative .affiliate-block .capabilities article{min-height:279px}
 #platform-conservative .capabilities article>img{width:54px;height:54px;object-fit:contain}
@@ -146,3 +146,8 @@
 /* Platform spacing refinement: logo, then grouped introduction and notes. */
 #ai-engine .intelligence{padding-bottom:128px}
 .platform-comparison[data-variant="one"] .pi-heading .section-title{padding:64px 0}
+
+/* Independent bullets aligned to the first text line. */
+#platform-conservative .affiliate-current li{align-items:flex-start;gap:12px}
+#platform-conservative .affiliate-note-dot{flex:0 0 12px;width:12px;height:12px;align-self:flex-start;margin-top:calc((1.5em - 12px)/2);border-radius:50%;background:var(--red)}
+#platform-conservative .affiliate-note-dot img{display:none}
