@@ -114,7 +114,7 @@
 #platform-conservative .affiliate-block .capabilities article:nth-child(2){grid-column:1;grid-row:2}
 #platform-conservative .affiliate-block .capabilities article:nth-child(3){grid-column:2;grid-row:2}
 #platform-conservative .capabilities article{padding:20px;border:1px solid rgba(0,0,0,.06);border-radius:40px;box-shadow:none;min-width:0}
-#platform-conservative .affiliate-block .capabilities article{min-height:279px}
+#platform-conservative .affiliate-block .capabilities article{min-height:0;align-self:start}
 #platform-conservative .capabilities article>img{width:54px;height:54px;object-fit:contain}
 #platform-conservative .capabilities h3{color:#000;font-size:18px;line-height:normal;margin:0;padding:8px 0}
 #platform-conservative .capabilities p{font-size:15px;line-height:1.7;letter-spacing:.45px;color:#808080}
@@ -149,5 +149,10 @@
 
 /* Independent bullets aligned to the first text line. */
 #platform-conservative .affiliate-current li{align-items:flex-start;gap:12px}
-#platform-conservative .affiliate-note-dot{flex:0 0 12px;width:12px;height:12px;align-self:flex-start;margin-top:calc((1.5em - 12px)/2);border-radius:50%;background:var(--red)}
+#platform-conservative .affiliate-note-dot{flex:0 0 6px;width:6px;height:6px;align-self:flex-start;margin-top:calc((1.5em - 6px)/2);border-radius:50%;background:var(--red)}
 #platform-conservative .affiliate-note-dot img{display:none}
+
+/* Chinese supporting notes: lighter body typography, distinct from overlines. */
+html[lang="zh-CN"] #platform-conservative .affiliate-current li{font-family:'PingFang SC','Microsoft YaHei',sans-serif;font-size:17px;font-weight:400;letter-spacing:0;line-height:1.5}
+html[lang="zh-HK"] #platform-conservative .affiliate-current li,html[lang="zh-TW"] #platform-conservative .affiliate-current li{font-family:'PingFang TC','Microsoft JhengHei',sans-serif;font-size:17px;font-weight:400;letter-spacing:0;line-height:1.5}
+html[lang^="zh"] #platform-conservative .affiliate-note-dot{margin-top:calc((1.5em - 6px)/2)}
