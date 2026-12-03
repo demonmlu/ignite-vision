@@ -28,9 +28,9 @@
 /* Office names share one heading row; only headquarters needs a badge. */
 .office-heading{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin-bottom:32px;min-height:34px}
 .contact-office .office-heading h3{margin:0}
-.office-headquarters{display:inline-flex;align-items:center;border:1px solid #cb302930;border-radius:4px;padding:4px 8px;color:var(--red);font-size:10px;font-weight:600;line-height:1.4;letter-spacing:1px}
-@media(max-width:600px){.office-heading{min-height:32px;gap:8px 12px}.office-headquarters{font-size:9px;letter-spacing:.7px}}
-@media(min-width:601px) and (max-width:1000px), (max-width:360px){.contact-office .office-heading h3{font-size:22px}.office-heading{gap:8px}.office-headquarters{font-size:8px;letter-spacing:.5px;padding:4px 6px}}
+.office-headquarters{display:inline-flex;align-items:center;border:1px solid #cb302930;border-radius:4px;padding:4px 8px;color:var(--red);font-size:13px;font-weight:600;line-height:1.4;letter-spacing:1px}
+@media(max-width:600px){.office-heading{min-height:32px;gap:8px 12px}.office-headquarters{font-size:13px;letter-spacing:.7px}}
+@media(min-width:601px) and (max-width:1000px), (max-width:360px){.contact-office .office-heading h3{font-size:22px}.office-heading{gap:8px}.office-headquarters{font-size:13px;letter-spacing:.5px;padding:4px 6px}}
 
 /* Candidate: text-first office rows, without embedded maps. */
 .contact-offices{background:#fff}
