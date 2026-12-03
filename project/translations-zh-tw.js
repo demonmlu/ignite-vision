@@ -6,3 +6,5 @@ Object.assign(window.siteZhTW,{"Blog":"部落格"});
 Object.assign(window.siteZhTW,{"Indonesia":"印尼"});
 
 Object.assign(window.siteZhTW,{"HOW WE WORK": "我們的工作流程", "Copy and paste your internal communication or agency brief about your brand values, target audience, campaign objectives, and budget parameters into the AI prompt window of our platform.": "將內部溝通內容或代理商簡報中有關品牌價值、目標受眾、行銷活動目標和預算參數的資訊，複製並粘貼到我們平台的 AI 提示窗口中。"});
+
+Object.assign(window.siteZhTW,{"Coupon and Price Comparison": "優惠券與價格比較", "ChineseAN partners with a large number of promotion driven content publishers": "ChineseAN 與眾多以促銷內容為主的內容發布商合作"});
