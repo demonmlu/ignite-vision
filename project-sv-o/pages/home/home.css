@@ -1,0 +1,114 @@
+.hero-grid, .section-inner, .stats-grid, .stats-heading { width: var(--width); margin-inline: auto }
+.hero { overflow: clip }
+.hero-grid { display: grid; grid-template-columns: 53% 47%; align-items: center; padding-top: clamp(50px, 4vw, 100px) }
+.hero-grid > :first-child { z-index: 1; pointer-events: none }
+.hero-grid > :first-child > * { pointer-events: auto }
+.hero h1 { font-size: clamp(44px, 5.12vw, 88px); line-height: 1.015; letter-spacing: -.054em; text-wrap: balance }
+.hero h1 span { color: var(--red); white-space: nowrap }
+.hero h1:lang(zh) { line-height: 1.16 }
+.hero h1:lang(id) { font-size: clamp(38px,4.1vw,72px) }
+.hero h1:lang(id) span { white-space: normal }
+.subtitle { margin: 26px 0 32px; max-width: min(31em,91%); line-height: 1.55; letter-spacing: -.012em }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 14px }
+.orbit { width: 114%; margin-left: -8%; aspect-ratio: 1.16; position: relative; pointer-events: none }
+.orbit canvas { width: 120%; height: 120%; position: absolute; inset: -10% }
+.portrait {
+  position: absolute; display: block; width: var(--w); left: var(--x); top: var(--y); aspect-ratio: .84;
+  background-image: url('../../assets/home/creators-color.webp'); background-size: auto 202%;
+  border-radius: 10%; box-shadow: 0 16px 34px -12px #23090944, 0 3px 8px #0001;
+  transform: translate(-50%,-50%) rotate(var(--angle));
+}
+.fashion { --x: 43%; --y: 43%; --w: 35%; --angle: -8deg; background-position: 6% .5% }
+.street { --x: 78%; --y: 24%; --w: 20%; --angle: 11deg; background-position: 93% .5% }
+.camera { --x: 19%; --y: 74%; --w: 18%; --angle: -13deg; background-position: 7% 99.5% }
+.music { --x: 72%; --y: 76%; --w: 24%; --angle: 8deg; background-position: 93% 99.5% }
+.hero-stats { grid-column: 1/-1; margin-top: clamp(40px, 4vw, 80px); border-block: 1px solid var(--line); padding: clamp(30px, 3vw, 54px) 0 }
+.hero-stats-grid, .stats-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) }
+.hero-stat, .stat { padding-inline: 4vw 10px; border-left: 1px solid var(--line) }
+.hero-stat:first-child, .stat:first-child { padding-left: 0; border: 0 }
+.num { font-size: clamp(46px, 4.3vw, 80px); letter-spacing: -.065em; font-weight: 500; line-height: 1.02 }
+.hero-stat small { color: var(--red); font-size: .78em; vertical-align: top }
+.hero-stat .week-unit { font-size: .65em; color: inherit; letter-spacing: -.05em; vertical-align: baseline }
+.hero-stat .week-unit:lang(id) { font-size: .5em }
+.label { color: var(--muted); margin-top: 10px; font-size: clamp(15px,1.17vw,21px) }
+.trust-bar { text-align: center; padding: clamp(48px,5vw,96px) 0 var(--space) }
+.trust-bar p { text-transform: uppercase; letter-spacing: .09em; font-size: clamp(12px,1vw,16px); margin: auto; width: var(--width); font-weight: 500 }
+.brand-marquee { margin-top: 36px; overflow-x: auto; scrollbar-width: none; mask-image: linear-gradient(90deg,transparent,black 10%,black 90%,transparent); user-select: none; cursor: grab }
+.brand-marquee:active { cursor: grabbing }
+.brand-set, .brand-track { display: flex; width: max-content }
+.brand-set { gap: 52px; padding-right: 52px }
+.brand-set img { height: 90px; width: auto; max-width: none }
+.challenge-toggle,.answer { display: none }
+@media(max-width:900px) {
+  .hero-grid { grid-template-columns: 52% 48% }
+  .hero h1 { font-size: 4.95vw }
+  .hero h1:lang(id) { font-size: 4vw }
+  .subtitle { font-size: 15px; max-width: 94%; margin: 18px 0 24px }
+  .hero-actions { gap: 10px }
+  .btn { font-size: 14px; padding: 14px 16px; gap: 8px }
+  .hero-stat, .stat { padding-left: 2.5vw }
+  .num { font-size: 5vw }
+}
+@media(max-width:720px) {
+  .hero-grid { display: block; padding-top: 40px }
+  .hero h1 { font-size: clamp(30px,10.15vw,61px) }
+  .hero h1:lang(id) { font-size: 8vw }
+  .subtitle { max-width: none }
+  .orbit { width: 108%; margin: 24px -4% 0 }
+  .hero-stats { margin-top: 32px }
+  .hero-stats-grid, .stats-grid { grid-template-columns: 1fr 1fr; gap: 26px 0 }
+  .hero-stat:nth-child(odd), .stat:nth-child(odd) { padding-left: 0; border: 0 }
+  .hero-stat, .stat { padding-left: 4vw }
+  .num { font-size: clamp(34px,9vw,52px) }
+  .label { font-size: 14px; margin-top: 6px }
+  .brand-set img { height: 72px }
+}
+@media(max-width:370px) {
+  .btn { font-size: 13px; padding: 13px 12px }
+}
+.challenge { background: #f5f5f6; padding-block: var(--space) }
+.challenge-heading { max-width: 1120px; margin: 0 auto 6vw; text-align: center }
+.challenge-heading .overline { justify-content: center }
+.challenge h2 { font-size: clamp(32px, 3.65vw, 66px); letter-spacing: -.045em; line-height: 1.1 }
+.challenge .card-grid-4, .value .section-inner { display: grid; grid-template-columns: 48% 45%; justify-content: space-between; align-items: start }
+.scene { position: sticky; grid-row: span 4; top: max(calc(var(--nav) + 24px), 22svh); width: 100%; height: min(40vw, 62svh); overflow: hidden; border-radius: 24px; background: #ddd }
+.scene img { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; filter: saturate(.85); transform: scale(1.08); opacity: 0; transition: transform .9s var(--ease),opacity .5s }
+.scene img:first-child, .scene img.current { opacity: 1; transform: none }
+.scene::after { content: ""; position: absolute; inset: auto 0 0; height: 6px; background: var(--red); transform: scaleX(var(--progress,.25)); transform-origin: left; transition: transform .5s var(--ease) }
+.challenge-card, .card-border { padding: clamp(34px,4vw,88px) 0; border-top: 1px solid #ccc; position: relative }
+.challenge-card:last-child, .card-border:last-child { border-bottom: 1px solid #ccc }
+.challenge-card p, .card-border p { margin-top: 16px; max-width: 30em }
+.challenge-card h3 { transition: color .4s }
+.challenge-card.current h3 { color: #d8131a }
+.value { background: var(--ink); color: white; padding-block: var(--space) }
+.value .section-title { position: sticky; top: max(calc(var(--nav) + 24px),20svh) }
+.value .section-title h2 { max-width: 11em; text-wrap: pretty }
+.card-border, .card-border:last-child { border-color: #ffffff40; padding-left: 70px }
+.card-border p { color: #bcbcc2 }
+.card-border svg { position: absolute; top: clamp(34px,4vw,88px); left: 0; width: 46px; stroke: #ff383d; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; transition: transform .6s var(--ease) }
+.card-border.current svg { transform: scale(1.16) rotate(-8deg) }
+.card-border::before { content: ""; position: absolute; top: -1px; left: 0; right: 0; height: 2px; background: #ff3037; transform: scaleX(0); transform-origin: left; transition: transform .65s var(--ease) }
+.card-border.current::before { transform: scaleX(1) }
+.stats-band { background: #d9121a; color: white; padding-block: clamp(60px,7vw,134px) }
+.stats-heading { display: block; font-size: 13px; letter-spacing: .1em; margin-bottom: 46px; font-weight: 600 }
+.stat { border-color: #fff6 }
+.stat .label { color: white }
+.stat .num { font-size: clamp(56px,6.6vw,118px) }
+.contact { padding: var(--space) 0; text-align: center; overflow: clip }
+.cta-block { max-width: 990px; margin: auto }
+.cta-block p { max-width: 32em; margin: 24px auto 34px }
+@media(max-width:800px) {
+  .challenge .card-grid-4, .value .section-inner { display: block }
+  .challenge-heading { text-align: left; margin-bottom: 34px }
+  .challenge-heading .overline { justify-content: flex-start }
+  .scene { display: none }
+  .challenge-card { border: none; padding: 0 0 38px }
+  .challenge-card:last-child { padding: 0; border: 0 }
+  .challenge-card img.mobile-photo { width: 100%; height: auto; aspect-ratio: 1.95; object-fit: cover; filter: saturate(.85); margin-bottom: 22px; border-radius: 16px }
+  .value .section-title { position: static; margin-bottom: 40px }
+  .card-border { padding-left: 48px }
+  .card-border svg { width: 32px }
+  .stat .num { font-size: 10vw }
+}
+@media(min-width:801px) { .mobile-photo { display: none } }
+@media(max-height:560px) { .value .section-title { position: static } }

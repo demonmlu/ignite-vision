@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ignite Vision · 图片与版式对照</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;display:flex;flex-direction:column;height:100vh;height:100dvh;font:14px/1.4 "Helvetica Neue",Arial,sans-serif;color:#fff;background:#161618}
+header,div{display:flex;align-items:center;gap:6px}
+header{padding:10px 4vw;gap:16px;flex-wrap:wrap;z-index:1}
+strong{font-size:15px;margin-right:auto}
+select,button{font:inherit;cursor:pointer;border:0;border-radius:8px;padding:10px 14px;background:#303033;color:white}
+select{color-scheme:dark}
+button[aria-pressed=true]{background:#fff;color:#111}
+div[hidden]{display:none}
+iframe{width:100%;border:0;flex:1;min-height:0;background:white}
+@media(max-width:800px){#layout{display:none}strong{display:none}header{gap:6px;padding:8px}select{margin-right:auto}button,select{padding:9px 8px;font-size:13px}}
+</style>
+</head>
+<body>
+<header>
+<strong>Ignite Vision　/　设计对照</strong>
+<select aria-label="预览区域">
+<option value="home">首页肖像</option>
+<option value="industry">首页行业场景</option>
+<option value="solutions">四类解决方案</option>
+<option value="contact">联系页</option>
+</select>
+<div id="color" role="group" aria-label="照片色彩">
+<button aria-pressed="false">黑白</button><button aria-pressed="true">自然色</button>
+</div>
+<div id="layout" hidden role="group" aria-label="联系页版式">
+<button aria-pressed="false">双列网格</button><button aria-pressed="true">单列竖排</button>
+</div>
+</header>
+<iframe title="官网预览"></iframe>
+<script>
+const frame=document.querySelector('iframe'), select=document.querySelector('select');
+const pages={home:['home','main'],industry:['home','.challenge .card-grid-4'],solutions:['solutions','#solution-1'],contact:['contact','.contact-section-heading']};
+const color=document.querySelector('#color'),layout=document.querySelector('#layout');
+const gridCSS=`@media(min-width:801px){
+  .contact-office-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:5vw 3.5vw}
+  .contact-office {display:block;padding:0;border:none}
+  .office-heading {margin:26px 0 20px}
+  .office-city-photo {aspect-ratio:2;border-radius:18px}
+  .office-details dl>div {grid-template-columns:22% 1fr;padding:12px 0;border-top:1px solid var(--line)}
+}`;
+function apply(){
+  const doc=frame.contentDocument;
+  const style=doc.getElementById('comparison');
+  if(!style)return;
+  const natural=color.lastElementChild.getAttribute('aria-pressed')==='true';
+  const vertical=layout.lastElementChild.getAttribute('aria-pressed')==='true';
+  style.textContent=(natural?'':`
+    .portrait {background-image:url("assets/home/creators.webp")}
+    .solution-visual img,.scene img,.challenge-card img.mobile-photo,.office-city-photo img {filter:grayscale(1)}
+  `)+(vertical?'':gridCSS);
+}
+for(const group of [color,layout])group.onclick=e=>{
+  if(e.target.tagName!=='BUTTON')return;
+  const doc=frame.contentDocument;
+  const row=[...doc.querySelectorAll('.contact-office')].find(el=>el.getBoundingClientRect().bottom>100);
+  const y=row?.getBoundingClientRect().top;
+  for(const btn of group.children)btn.setAttribute('aria-pressed',String(btn===e.target));
+  apply();
+  if(row&&y<100)frame.contentWindow.scrollBy({top:row.getBoundingClientRect().top-y,behavior:'instant'});
+};
+frame.onload=()=>{
+  const doc=frame.contentDocument;
+  if(!doc)return;
+  const style=doc.createElement('style');style.id='comparison';doc.head.append(style);
+  apply();
+  const target=doc.querySelector(pages[select.value][1]);
+  if(target){
+    target.scrollIntoView({behavior:'instant'});
+    if(select.value==="contact")frame.contentWindow.scrollBy({top:-36,behavior:"instant"});
+  }
+};
+function load(){
+  const view=Object.hasOwn(pages,location.hash.slice(1))?location.hash.slice(1):'home';
+  select.value=view;
+  layout.hidden=view!=='contact';
+  frame.src='../'+pages[view][0]+'.html?lang=en';
+}
+select.onchange=()=>location.hash=select.value;
+window.onhashchange=load;
+load();
+</script>
+</body>
+</html>

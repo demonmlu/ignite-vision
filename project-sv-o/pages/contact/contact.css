@@ -1,0 +1,28 @@
+.contact-start { display: grid; grid-template-columns: 48% 44%; align-items: center; justify-content: space-between; border-block: 1px solid var(--line); padding-block: clamp(52px,7vw,110px) }
+.contact-start p, .contact-section-heading p { margin-top: 22px }
+.contact-team-email { display: block; background: var(--ink); color: white; padding: clamp(28px,3.4vw,64px); border-radius: 24px; transition: background .35s }
+.contact-team-email strong { display: flex; align-items: center; justify-content: space-between; font-size: clamp(21px,2.3vw,44px); font-weight: 500; letter-spacing: -.046em; gap: 8px; margin-top: 34px }
+.contact-email-arrow { flex: none; width: 1.25em; height: 1.25em; transition: transform .4s var(--ease) }
+.contact-team-email:hover { background: var(--red) }
+.contact-team-email:hover svg { transform: translate(4px,-4px) }
+.contact-offices { padding-block: var(--space) }
+.contact-office-grid { display: grid; grid-template-columns: minmax(0,1fr); margin-top: 56px }
+.contact-office { display: grid; grid-template-columns: 26% minmax(0,1fr); gap: min(5vw,86px); padding: clamp(22px,2.15vw,40px) 0; border-top: 1px solid var(--line); align-items: center }
+.office-city-photo { aspect-ratio: 1.68; border-radius: 14px; overflow: hidden }
+.office-city-photo img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.8); transition: transform 1s var(--ease) }
+.contact-office:hover img { transform: scale(1.04) }
+.office-heading { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin: 0 0 18px }
+.office-headquarters { font-size: 12px; color: #c80f16; letter-spacing: .05em; font-weight: 600 }
+.office-details dl > div { display: grid; grid-template-columns: clamp(80px,8.4vw,120px) minmax(0,1fr); gap: 14px; padding: 6px 0 }
+.office-details dt, .office-language-note { color: var(--muted) }
+.office-details a { text-decoration: underline; text-underline-offset: 4px }
+.office-details a:hover { color: var(--red) }
+@media(max-width:800px) {
+  .contact-start, .contact-office-grid { grid-template-columns: 100%; gap: 34px }
+  .contact-office { display: block; padding: 0; border: none }
+  .office-city-photo { aspect-ratio: 2; border-radius: 18px }
+  .office-heading { margin: 26px 0 20px }
+  .office-details dl > div { grid-template-columns: 22% minmax(0,1fr); border-top: 1px solid var(--line); padding: 12px 0 }
+  .contact-team-email { padding: 24px }
+  .contact-team-email strong { font-size: clamp(19px,5.7vw,32px) }
+}
