@@ -38,7 +38,11 @@
 .solution-copy .benefits{background:none;border-radius:0;padding:24px 0}
 .solution-copy .benefits h3{font-size:18px;color:var(--red);margin-bottom:8px}
 .solution-copy .benefits ul{gap:0}
-.solution-copy .benefits li{font-weight:400;padding:4px 0;gap:4px}
+.solution-copy .benefits li{font-weight:400;padding:4px 0;gap:8px;align-items:flex-start}
+.solution-copy .benefits li img{width:16px;height:16px;margin-top:calc((1.7em - 16px) / 2)}
+@media(max-width:600px){
+ .solution-challenge,.solution-description,.solution-copy .benefits li{font-family:var(--font);font-size:16px;letter-spacing:.2px}
+}
 @media(max-width:1000px){
  .solution-grid{grid-template-columns:minmax(0,1fr)}
  .solution-copy{padding:0}

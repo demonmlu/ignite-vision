@@ -147,15 +147,15 @@
 #ai-engine .intelligence{padding-bottom:128px}
 .platform-comparison[data-variant="one"] .pi-heading .section-title{padding:64px 0}
 
-/* Independent bullets aligned to the first text line. */
-#platform-conservative .affiliate-current li{align-items:flex-start;gap:12px}
-#platform-conservative .affiliate-note-dot{flex:0 0 6px;width:6px;height:6px;align-self:flex-start;margin-top:calc((1.5em - 6px)/2);border-radius:50%;background:var(--red)}
-#platform-conservative .affiliate-note-dot img{display:none}
+/* Independent tick icons aligned to the first text line. */
+#platform-conservative .affiliate-current li{align-items:flex-start;gap:10px}
+#platform-conservative .affiliate-note-dot{flex:0 0 16px;width:16px;height:16px;align-self:flex-start;margin-top:calc((1.5em - 16px)/2);border-radius:0;background:none}
+#platform-conservative .affiliate-note-dot img{display:block;width:16px;height:16px;transform:none}
 
 /* Chinese supporting notes: lighter body typography, distinct from overlines. */
 html[lang="zh-CN"] #platform-conservative .affiliate-current li{font-family:'PingFang SC','Microsoft YaHei',sans-serif;font-size:17px;font-weight:400;letter-spacing:0;line-height:1.5}
 html[lang="zh-HK"] #platform-conservative .affiliate-current li,html[lang="zh-TW"] #platform-conservative .affiliate-current li{font-family:'PingFang TC','Microsoft JhengHei',sans-serif;font-size:17px;font-weight:400;letter-spacing:0;line-height:1.5}
-html[lang^="zh"] #platform-conservative .affiliate-note-dot{margin-top:calc((1.5em - 6px)/2)}
+html[lang^="zh"] #platform-conservative .affiliate-note-dot{margin-top:calc((1.5em - 16px)/2)}
 
 /* ChineseAN capability order from Figma 870:3469; retain current visual styles. */
 #platform-conservative .affiliate-block .capabilities article:nth-child(n){grid-column:auto;grid-row:auto;min-height:0;align-self:stretch}

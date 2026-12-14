@@ -88,7 +88,7 @@ window.siteId = {
   "Our Journey of Partnership and AI": "Perjalanan Kami dalam Kemitraan dan AI",
   "Founded in Hong Kong; ChineseAN affiliate network platform launched": "Didirikan di Hong Kong; meluncurkan platform jaringan afiliasi ChineseAN",
   "Expanded to Guangzhou; launched Tinmoo, one of China’s earliest mobile ad networks": "Berekspansi ke Guangzhou; meluncurkan Tinmoo, salah satu jaringan iklan seluler paling awal di Tiongkok",
-  "Launched Offerwow, a rewards platform which helps brands engage and connect with consumers": "Meluncurkan Offerwow, platform hadiah yang membantu merek berinteraksi dan terhubung dengan konsumen",
+  "Launched OfferWOW, a rewards platform which helps brands engage and connect with consumers": "Meluncurkan OfferWOW, platform hadiah yang membantu merek berinteraksi dan terhubung dengan konsumen",
   "Launched Fun Money, a community of Hong Kong consumers who look for fun and smart shopping experience": "Meluncurkan Fun Money, komunitas konsumen Hong Kong yang mencari pengalaman belanja yang menyenangkan dan cerdas",
   "Launched Quality Vision, an AI-driven solution for preventing registration fraud on PC and mobile devices": "Meluncurkan Quality Vision, solusi berbasis AI untuk mencegah penipuan pendaftaran di perangkat PC dan seluler",
   "Launched Loyalty Vision, a suite of AI solutions for boosting revenue of e-commerce stores through enhancement of customer loyalty": "Meluncurkan Loyalty Vision, rangkaian solusi AI untuk meningkatkan pendapatan toko e-commerce melalui penguatan loyalitas pelanggan",
