@@ -1,0 +1,75 @@
+{
+  "site": {
+    "name": "Ignite Vision",
+    "domain": "https://ignite-vision.com",
+    "defaultLocale": "en",
+    "locales": ["en", "zh-CN", "zh-HK", "zh-TW", "id"],
+    "foundingYear": 2007,
+    "headquarters": "Hong Kong",
+    "contact": {
+      "generalEmail": "bd@ignite-vision.com",
+      "indonesiaEmail": "bd.id@ignite-vision.com",
+      "offices": ["Hong Kong", "Singapore", "Taipei", "Guangzhou", "Jakarta"]
+    }
+  },
+  "seo": {
+    "ogImage": "/assets/images/solutions/hero-banner.png",
+    "allowAiCrawlers": [
+      "OAI-SearchBot",
+      "PerplexityBot",
+      "Claude-SearchBot",
+      "Google-Extended"
+    ]
+  },
+  "pages": [
+    {
+      "file": "index.html",
+      "path": "/",
+      "title": "Home — Ignite Vision",
+      "priority": "1.0",
+      "changefreq": "weekly"
+    },
+    {
+      "file": "platform.html",
+      "path": "/platform.html",
+      "title": "Platform — Ignite Vision",
+      "priority": "0.9",
+      "changefreq": "monthly"
+    },
+    {
+      "file": "solutions.html",
+      "path": "/solutions.html",
+      "title": "Solutions — Ignite Vision",
+      "priority": "0.9",
+      "changefreq": "monthly"
+    },
+    {
+      "file": "about.html",
+      "path": "/about.html",
+      "title": "About — Ignite Vision",
+      "priority": "0.8",
+      "changefreq": "monthly"
+    },
+    {
+      "file": "contact.html",
+      "path": "/contact.html",
+      "title": "Contact — Ignite Vision",
+      "priority": "0.8",
+      "changefreq": "monthly"
+    },
+    {
+      "file": "privacy.html",
+      "path": "/privacy.html",
+      "title": "Privacy Policy — Ignite Vision",
+      "priority": "0.3",
+      "changefreq": "yearly"
+    },
+    {
+      "file": "terms.html",
+      "path": "/terms.html",
+      "title": "Terms of Service — Ignite Vision",
+      "priority": "0.3",
+      "changefreq": "yearly"
+    }
+  ]
+}

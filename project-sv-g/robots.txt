@@ -1,0 +1,18 @@
+# Search & AI Crawler Policy — generated from site.config.json
+User-agent: *
+Allow: /
+Disallow: /scripts/
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://ignite-vision.com/sitemap.xml

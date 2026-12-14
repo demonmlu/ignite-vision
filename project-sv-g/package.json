@@ -1,0 +1,11 @@
+{
+  "name": "ignite-vision-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ignite Vision corporate website — structured static MPA with SEO/GEO standards and multi-locale support.",
+  "scripts": {
+    "dev": "python3 -m http.server 4173",
+    "seo:generate": "python3 scripts/generate-seo.py",
+    "verify": "python3 scripts/verify-site.py"
+  }
+}

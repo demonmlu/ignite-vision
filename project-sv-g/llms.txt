@@ -1,0 +1,25 @@
+# Ignite Vision
+
+> Headquartered in Hong Kong since 2007, Ignite Vision is a multinational marketing technology group building AI-powered influencer and channel partnership marketing infrastructure across APAC, connecting brands with over 2 million creators and 60,000 channels through its sub-platforms ChineseAN and Starry.
+
+## Core Pages
+
+- [Home](https://ignite-vision.com/): Overview of Ignite Vision's AI partnership marketing platform, APAC scale (2M+ creators, 60,000+ channels), and brand partners.
+- [Platform](https://ignite-vision.com/platform.html): Architecture and capabilities of Ignite Vision's proprietary AI matching engine and sub-platforms ChineseAN (affiliate & channel marketing) and Starry (influencer marketing).
+- [Solutions](https://ignite-vision.com/solutions.html): Tailored partnership marketing workflows for e-commerce brands, retail chains, cross-border market entry, and marketing agencies.
+- [About](https://ignite-vision.com/about.html): Company mission, vision, founding story, and growth milestones across APAC since 2007.
+- [Contact](https://ignite-vision.com/contact.html): Regional offices in Hong Kong, Singapore, Taipei, Guangzhou, and Jakarta, with direct business development contacts (`bd@ignite-vision.com`, `bd.id@ignite-vision.com`).
+
+## Policies
+
+- [Privacy Policy](https://ignite-vision.com/privacy.html): Data collection, creator profile handling, fraud prevention, and privacy practices across six APAC markets.
+- [Terms of Service](https://ignite-vision.com/terms.html): Terms governing website access and public information regarding ChineseAN and Starry.
+
+## Languages
+
+This site supports 5 locales via URL query parameter (`?lang=`):
+- English (`en`, default)
+- Simplified Chinese (`zh-CN`)
+- Traditional Chinese — Hong Kong (`zh-HK`)
+- Traditional Chinese — Taiwan (`zh-TW`)
+- Bahasa Indonesia (`id`)

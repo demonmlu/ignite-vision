@@ -1,0 +1,50 @@
+/* Part-by-part progressive scroll reveal — sharp architectural arrival */
+.scroll-reveal {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0);
+  transition:
+    opacity 480ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 540ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.scroll-reveal.reveal-visible,
+.scroll-reveal:focus-within {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Sharp architectural curtain wipe for full-bleed solution visuals */
+.solution-visual.scroll-reveal {
+  opacity: 0;
+  clip-path: inset(0 0 12% 0);
+  transform: none;
+  transition:
+    opacity 540ms cubic-bezier(0.22, 1, 0.36, 1),
+    clip-path 720ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.solution-visual.scroll-reveal.reveal-visible {
+  opacity: 1;
+  clip-path: inset(0 0 0 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal,
+  .solution-visual.scroll-reveal {
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+    transition: none;
+  }
+}
+
+@media print {
+  .scroll-reveal,
+  .solution-visual.scroll-reveal {
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+  }
+}
